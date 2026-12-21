@@ -160,6 +160,7 @@
     "https://www.pusan.ac.kr/kor/CMS/Board/Board.do?mCode=MN095&mode=view&mgr_seq=3&board_seq=1512674",
     "https://www.pusan.ac.kr/kor/CMS/Board/Board.do?mCode=MN095&mode=view&mgr_seq=3&board_seq=1512125",
     "https://www.pusan.ac.kr/kor/CMS/Board/Board.do?mCode=MN095&mode=view&mgr_seq=3&board_seq=1509643",
+    "https://www.pusan.ac.kr/kor/CMS/Board/Board.do?mCode=MN095&mode=view&mgr_seq=3&board_seq=1512950",
     "https://www.pusan.ac.kr/kor/CMS/Board/Board.do?mCode=MN095&mode=view&mgr_seq=3&board_seq=1512939",
     "https://www.pusan.ac.kr/kor/CMS/Board/Board.do?mCode=MN095&mode=view&mgr_seq=3&board_seq=1512932",
     "https://www.pusan.ac.kr/kor/CMS/Board/Board.do?mCode=MN095&mode=view&mgr_seq=3&board_seq=1512928",
@@ -175,7 +176,7 @@
     "https://www.pusan.ac.kr/kor/CMS/Board/Board.do?mCode=MN095&mode=view&mgr_seq=3&board_seq=1512837",
     "https://www.pusan.ac.kr/kor/CMS/Board/Board.do?mCode=MN095&mode=view&mgr_seq=3&board_seq=1512816",
     "https://www.pusan.ac.kr/kor/CMS/Board/Board.do?mCode=MN095&mode=view&mgr_seq=3&board_seq=1512814",
-    "https://www.pusan.ac.kr/kor/CMS/Board/Board.do?mCode=MN095&mode=view&mgr_seq=3&board_seq=1512813",
+    "https://www.pusan.ac.kr/kor/CMS/Board/Board.do?mCode=MN095&page=2&mode=view&mgr_seq=3&board_seq=1512813",
     "https://www.pusan.ac.kr/kor/CMS/Board/Board.do?mCode=MN095&page=2&mode=view&mgr_seq=3&board_seq=1512806",
     "https://www.pusan.ac.kr/kor/CMS/Board/Board.do?mCode=MN095&page=2&mode=view&mgr_seq=3&board_seq=1512804",
     "https://www.pusan.ac.kr/kor/CMS/Board/Board.do?mCode=MN095&page=2&mode=view&mgr_seq=3&board_seq=1512803",
@@ -195,7 +196,7 @@
     "https://www.pusan.ac.kr/kor/CMS/Board/Board.do?mCode=MN095&page=2&mode=view&mgr_seq=3&board_seq=1512696",
     "https://www.pusan.ac.kr/kor/CMS/Board/Board.do?mCode=MN095&page=2&mode=view&mgr_seq=3&board_seq=1512689",
     "https://www.pusan.ac.kr/kor/CMS/Board/Board.do?mCode=MN095&page=2&mode=view&mgr_seq=3&board_seq=1512686",
-    "https://www.pusan.ac.kr/kor/CMS/Board/Board.do?mCode=MN095&page=2&mode=view&mgr_seq=3&board_seq=1512677",
+    "https://www.pusan.ac.kr/kor/CMS/Board/Board.do?mCode=MN095&page=3&mode=view&mgr_seq=3&board_seq=1512677",
     "https://www.pusan.ac.kr/kor/CMS/Board/Board.do?mCode=MN095&page=3&mode=view&mgr_seq=3&board_seq=1512673",
     "https://www.pusan.ac.kr/kor/CMS/Board/Board.do?mCode=MN095&page=3&mode=view&mgr_seq=3&board_seq=1512667",
     "https://www.pusan.ac.kr/kor/CMS/Board/Board.do?mCode=MN095&page=3&mode=view&mgr_seq=3&board_seq=1512666",
@@ -214,8 +215,7 @@
     "https://www.pusan.ac.kr/kor/CMS/Board/Board.do?mCode=MN095&page=3&mode=view&mgr_seq=3&board_seq=1512546",
     "https://www.pusan.ac.kr/kor/CMS/Board/Board.do?mCode=MN095&page=3&mode=view&mgr_seq=3&board_seq=1512518",
     "https://www.pusan.ac.kr/kor/CMS/Board/Board.do?mCode=MN095&page=3&mode=view&mgr_seq=3&board_seq=1512510",
-    "https://www.pusan.ac.kr/kor/CMS/Board/Board.do?mCode=MN095&page=3&mode=view&mgr_seq=3&board_seq=1512495",
-    "https://www.pusan.ac.kr/kor/CMS/Board/Board.do?mCode=MN095&page=3&mode=view&mgr_seq=3&board_seq=1512459"
+    "https://www.pusan.ac.kr/kor/CMS/Board/Board.do?mCode=MN095&page=3&mode=view&mgr_seq=3&board_seq=1512495"
   ],
   "취업지원센터 공지": [
     "https://job.pusan.ac.kr/ko/notice/notice/view/204700?p=1",
@@ -235,11 +235,12 @@
     "https://job.pusan.ac.kr/ko/notice/notice/view/203198?p=1",
     "https://job.pusan.ac.kr/ko/notice/notice/view/200028?p=1",
     "https://job.pusan.ac.kr/ko/notice/notice/view/23983?p=1",
-    "https://job.pusan.ac.kr/ko/notice/notice/view/204699?p=1",
-    "https://job.pusan.ac.kr/ko/notice/notice/view/204693?p=1",
-    "https://job.pusan.ac.kr/ko/notice/notice/view/204692?p=1"
+    "https://job.pusan.ac.kr/ko/notice/notice/view/204702?p=1",
+    "https://job.pusan.ac.kr/ko/notice/notice/view/204701?p=1",
+    "https://job.pusan.ac.kr/ko/notice/notice/view/204699?p=1"
   ],
   "AI융합교육원": [
+    "https://swedu.pusan.ac.kr/bbs/swedu/2265/1494505/artclView.do?layout=unknown",
     "https://swedu.pusan.ac.kr/bbs/swedu/2265/1494400/artclView.do?layout=unknown",
     "https://swedu.pusan.ac.kr/bbs/swedu/2265/1494303/artclView.do?layout=unknown",
     "https://swedu.pusan.ac.kr/bbs/swedu/2265/1490977/artclView.do?layout=unknown",
@@ -288,8 +289,7 @@
     "https://swedu.pusan.ac.kr/bbs/swedu/2265/1455282/artclView.do?layout=unknown",
     "https://swedu.pusan.ac.kr/bbs/swedu/2265/1453534/artclView.do?layout=unknown",
     "https://swedu.pusan.ac.kr/bbs/swedu/2265/1453029/artclView.do?layout=unknown",
-    "https://swedu.pusan.ac.kr/bbs/swedu/2265/1452970/artclView.do?layout=unknown",
-    "https://swedu.pusan.ac.kr/bbs/swedu/2265/1452948/artclView.do?layout=unknown"
+    "https://swedu.pusan.ac.kr/bbs/swedu/2265/1452970/artclView.do?layout=unknown"
   ],
   "부경대 공학교육혁신센터": [
     "https://icee.pknu.ac.kr/icee/6620?action=view&no=9998493",
