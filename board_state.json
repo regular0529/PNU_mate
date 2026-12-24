@@ -211,13 +211,16 @@
     "https://www.pusan.ac.kr/kor/CMS/Board/Board.do?mCode=MN095&page=3&mode=view&mgr_seq=3&board_seq=1512666",
     "https://www.pusan.ac.kr/kor/CMS/Board/Board.do?mCode=MN095&page=3&mode=view&mgr_seq=3&board_seq=1512664",
     "https://www.pusan.ac.kr/kor/CMS/Board/Board.do?mCode=MN095&page=3&mode=view&mgr_seq=3&board_seq=1512660",
-    "https://www.pusan.ac.kr/kor/CMS/Board/Board.do?mCode=MN095&page=3&mode=view&mgr_seq=3&board_seq=1512653",
     "https://www.pusan.ac.kr/kor/CMS/Board/Board.do?mCode=MN095&page=3&mode=view&mgr_seq=3&board_seq=1512621",
     "https://www.pusan.ac.kr/kor/CMS/Board/Board.do?mCode=MN095&page=3&mode=view&mgr_seq=3&board_seq=1512605",
     "https://www.pusan.ac.kr/kor/CMS/Board/Board.do?mCode=MN095&page=3&mode=view&mgr_seq=3&board_seq=1512599",
-    "https://www.pusan.ac.kr/kor/CMS/Board/Board.do?mCode=MN095&page=3&mode=view&mgr_seq=3&board_seq=1512590"
+    "https://www.pusan.ac.kr/kor/CMS/Board/Board.do?mCode=MN095&page=3&mode=view&mgr_seq=3&board_seq=1512590",
+    "https://www.pusan.ac.kr/kor/CMS/Board/Board.do?mCode=MN095&page=3&mode=view&mgr_seq=3&board_seq=1512549"
   ],
   "취업지원센터 공지": [
+    "https://job.pusan.ac.kr/ko/notice/notice/view/204709?p=1",
+    "https://job.pusan.ac.kr/ko/notice/notice/view/204708?p=1",
+    "https://job.pusan.ac.kr/ko/notice/notice/view/204707?p=1",
     "https://job.pusan.ac.kr/ko/notice/notice/view/204703?p=1",
     "https://job.pusan.ac.kr/ko/notice/notice/view/204700?p=1",
     "https://job.pusan.ac.kr/ko/notice/notice/view/204698?p=1",
@@ -234,10 +237,7 @@
     "https://job.pusan.ac.kr/ko/notice/notice/view/203798?p=1",
     "https://job.pusan.ac.kr/ko/notice/notice/view/203742?p=1",
     "https://job.pusan.ac.kr/ko/notice/notice/view/203198?p=1",
-    "https://job.pusan.ac.kr/ko/notice/notice/view/200028?p=1",
-    "https://job.pusan.ac.kr/ko/notice/notice/view/23983?p=1",
-    "https://job.pusan.ac.kr/ko/notice/notice/view/204705?p=1",
-    "https://job.pusan.ac.kr/ko/notice/notice/view/204702?p=1"
+    "https://job.pusan.ac.kr/ko/notice/notice/view/200028?p=1"
   ],
   "AI융합교육원": [
     "https://swedu.pusan.ac.kr/bbs/swedu/2265/1494857/artclView.do?layout=unknown",
@@ -332,6 +332,7 @@
     "https://me.pusan.ac.kr/new/sub05/sub01_01.php?seq=5232&db=hakbunotice&page_mode=view",
     "https://me.pusan.ac.kr/new/sub05/sub01_01.php?seq=5242&db=hakbunotice&page_mode=view",
     "https://me.pusan.ac.kr/new/sub05/sub01_01.php?seq=5244&db=hakbunotice&page_mode=view",
+    "https://me.pusan.ac.kr/new/sub05/sub01_01.php?seq=5253&db=hakbunotice&page_mode=view",
     "https://me.pusan.ac.kr/new/sub05/sub01_01.php?seq=5252&db=hakbunotice&page_mode=view",
     "https://me.pusan.ac.kr/new/sub05/sub01_01.php?seq=5251&db=hakbunotice&page_mode=view",
     "https://me.pusan.ac.kr/new/sub05/sub01_01.php?seq=5250&db=hakbunotice&page_mode=view",
@@ -339,7 +340,6 @@
     "https://me.pusan.ac.kr/new/sub05/sub01_01.php?seq=5248&db=hakbunotice&page_mode=view",
     "https://me.pusan.ac.kr/new/sub05/sub01_01.php?seq=5247&db=hakbunotice&page_mode=view",
     "https://me.pusan.ac.kr/new/sub05/sub01_01.php?seq=5246&db=hakbunotice&page_mode=view",
-    "https://me.pusan.ac.kr/new/sub05/sub01_01.php?seq=5245&db=hakbunotice&page_mode=view",
-    "https://me.pusan.ac.kr/new/sub05/sub01_01.php?seq=5243&db=hakbunotice&page_mode=view"
+    "https://me.pusan.ac.kr/new/sub05/sub01_01.php?seq=5245&db=hakbunotice&page_mode=view"
   ]
 }
